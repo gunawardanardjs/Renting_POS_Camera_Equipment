@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="dashboardPane" prefHeight="706.0" prefWidth="892.0" styleClass="dashboard-pane" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.controller.DashboardController">
+   <children>
+      <VBox layoutX="40.0" layoutY="40.0" spacing="30.0">
+         <children>
+            <!-- Header -->
+            <Label text="Dashboard Overview" styleClass="dashboard-title">
+               <font>
+                  <Font name="Segoe UI Bold" size="32.0" />
+               </font>
+            </Label>
+            
+            <!-- Statistics Cards -->
+            <HBox spacing="30.0">
+               <children>
+                  <!-- Total Equipment Card -->
+                  <VBox styleClass="stat-card" prefHeight="180.0" prefWidth="250.0">
+                     <children>
+                        <Label text="Total Equipment" styleClass="stat-label" />
+                        <Label fx:id="lblTotalEquipment" text="0" styleClass="stat-value" />
+                        <Label text="Items in inventory" styleClass="stat-subtitle" />
+                     </children>
+                  </VBox>
+                  
+                  <!-- Active Rentals Card -->
+                  <VBox styleClass="stat-card stat-card-active" prefHeight="180.0" prefWidth="250.0">
+                     <children>
+                        <Label text="Active Rentals" styleClass="stat-label" />
+                        <Label fx:id="lblActiveRentals" text="0" styleClass="stat-value" />
+                        <Label text="Currently rented" styleClass="stat-subtitle" />
+                     </children>
+                  </VBox>
+                  
+                  <!-- Overdue Items Card -->
+                  <VBox styleClass="stat-card stat-card-overdue" prefHeight="180.0" prefWidth="250.0">
+                     <children>
+                        <Label text="Overdue Items" styleClass="stat-label" />
+                        <Label fx:id="lblOverdueItems" text="0" styleClass="stat-value" />
+                        <Label text="Requires attention" styleClass="stat-subtitle" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            
+            <!-- Quick Actions Section -->
+            <VBox spacing="15.0">
+               <Label text="Quick Actions" styleClass="section-title">
+                  <font>
+                     <Font name="Segoe UI Semibold" size="24.0" />
+                  </font>
+               </Label>
+               <HBox spacing="20.0">
+                  <children>
+                     <Button onAction="#newRentalOnAction" styleClass="action-button action-button-primary" text="New Rental" />
+                     <Button onAction="#addCustomerOnAction" styleClass="action-button action-button-secondary" text="Add Customer" />
+                     <Button onAction="#refreshOnAction" styleClass="action-button action-button-refresh" text="Refresh" />
+                  </children>
+               </HBox>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

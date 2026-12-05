@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="339.0" prefWidth="346.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.controller.CategoryDetailsFormController">
+   <children>
+      <Label alignment="CENTER" layoutX="-6.0" layoutY="-2.0" prefHeight="58.0" prefWidth="353.0" style="-fx-background-color: grey;" text="Enter Category Details" textFill="WHITE">
+         <font>
+            <Font name="Cambria Bold" size="30.0" />
+         </font>
+      </Label>
+      <Label fx:id="branchCode" layoutX="20.0" layoutY="68.0" prefHeight="26.0" prefWidth="109.0" text="Category Code:">
+         <font>
+            <Font name="Cambria Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="branchName" layoutX="20.0" layoutY="103.0" prefHeight="26.0" prefWidth="109.0" text="Category Name:">
+         <font>
+            <Font name="Cambria Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="address" layoutX="20.0" layoutY="140.0" prefHeight="26.0" prefWidth="109.0" text="Description:">
+         <font>
+            <Font name="Cambria Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="contactNo" layoutX="20.0" layoutY="173.0" prefHeight="26.0" prefWidth="138.0" text="Base Price Factor:">
+         <font>
+            <Font name="Cambria Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCode" layoutX="172.0" layoutY="68.0" prefHeight="26.0" prefWidth="153.0" />
+      <TextField fx:id="txtName" layoutX="172.0" layoutY="103.0" prefHeight="26.0" prefWidth="153.0" />
+      <TextField fx:id="txtDescription" layoutX="172.0" layoutY="140.0" prefHeight="26.0" prefWidth="153.0" />
+      <TextField fx:id="txtBasePriceFactor" layoutX="172.0" layoutY="173.0" prefHeight="26.0" prefWidth="153.0" />
+      <Button fx:id="btnSave" layoutX="158.0" layoutY="288.0" mnemonicParsing="false" onAction="#saveOnAction" text="Save">
+         <font>
+            <Font name="Cambria Bold" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnClear" layoutX="222.0" layoutY="288.0" mnemonicParsing="false" onAction="#clearOnAction" text="Clear">
+         <font>
+            <Font name="Cambria Bold" size="14.0" />
+         </font>
+      </Button>
+      <Label fx:id="contactNo1" layoutX="20.0" layoutY="209.0" prefHeight="26.0" prefWidth="138.0" text="Weekend Multiplier:">
+         <font>
+            <Font name="Cambria Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtWeekendMultiplier" layoutX="172.0" layoutY="209.0" prefHeight="26.0" prefWidth="153.0" />
+      <Label fx:id="contactNo11" layoutX="20.0" layoutY="243.0" prefHeight="26.0" prefWidth="138.0" text="Late Fee Per Day:">
+         <font>
+            <Font name="Cambria Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtLateFeePerDay" layoutX="172.0" layoutY="243.0" prefHeight="26.0" prefWidth="153.0" />
+   </children>
+</AnchorPane>

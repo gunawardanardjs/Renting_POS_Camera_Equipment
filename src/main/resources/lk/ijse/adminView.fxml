@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="300.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.controller.AdminViewController">
+   <center>
+      <AnchorPane fx:id="contentPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="410.0" prefWidth="590.0" />
+   </center>
+   <left>
+      <VBox BorderPane.alignment="CENTER">
+         <children>
+            <Pane prefHeight="421.0" prefWidth="210.0" style="-fx-background-color: grey;">
+               <children>
+                  <Label fx:id="dashboard" layoutX="32.0" layoutY="26.0" onMouseClicked="#dashboardOnClick" text="Dashboard" textFill="#f4eeee">
+                     <font>
+                        <Font name="Georgia Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="branch" layoutX="32.0" layoutY="60.0" onMouseClicked="#branchOnClick" text="Branches" textFill="#f4eeee">
+                     <font>
+                        <Font name="Georgia Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="category" layoutX="32.0" layoutY="107.0" onMouseClicked="#categoryOnClick" text="Categories" textFill="#f4eeee">
+                     <font>
+                        <Font name="Georgia Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="equipment" layoutX="32.0" layoutY="152.0" onMouseClicked="#equipmentOnClick" text="Equipment" textFill="#f4eeee">
+                     <font>
+                        <Font name="Georgia Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="customer" layoutX="32.0" layoutY="197.0" onMouseClicked="#customerOnClick" text="Customers" textFill="#f4eeee">
+                     <font>
+                        <Font name="Georgia Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="raservation" layoutX="32.0" layoutY="242.0" onMouseClicked="#reservationOnClick" text="Reservation" textFill="#f4eeee">
+                     <font>
+                        <Font name="Georgia Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="rental" layoutX="32.0" layoutY="287.0" onMouseClicked="#rentalOnClick" text="Rental" textFill="#f4eeee">
+                     <font>
+                        <Font name="Georgia Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="overdueRental" layoutX="32.0" layoutY="332.0" onMouseClicked="#overdue_rentalOnClick" prefWidth="171.0" text="Overdue Rentals" textFill="#f4eeee">
+                     <font>
+                        <Font name="Georgia Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="report" layoutX="32.0" layoutY="377.0" onMouseClicked="#reportOnClick" text="Reports" textFill="#f4eeee">
+                     <font>
+                        <Font name="Georgia Bold" size="18.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Pane>
+         </children>
+      </VBox>
+   </left>
+   <top>
+      <Pane prefHeight="76.0" prefWidth="1168.0" style="-fx-background-color: black;" BorderPane.alignment="CENTER">
+         <children>
+            <Label layoutX="253.0" layoutY="9.0" prefHeight="58.0" prefWidth="296.0" text="GearRent Pro" textFill="#fcfffe">
+               <font>
+                  <Font name="Rockwell Extra Bold" size="34.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+   </top>
+</BorderPane>

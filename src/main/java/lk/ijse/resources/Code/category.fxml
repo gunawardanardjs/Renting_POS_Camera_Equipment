@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="566.0" prefWidth="727.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.controller.CategoryController">
+   <center>
+      <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="554.0" prefWidth="752.0">
+         <children>
+            <Label alignment="CENTER" layoutX="-6.0" layoutY="-9.0" prefHeight="87.0" prefWidth="762.0" style="-fx-background-color: grey;" text="Category Management" textFill="WHITE">
+               <font>
+                  <Font name="Segoe UI Black" size="39.0" />
+               </font>
+            </Label>
+            <Button fx:id="btnEdit" layoutX="257.0" layoutY="519.0" mnemonicParsing="false" onAction="#editOnAction" text="Edit Category">
+               <font>
+                  <Font name="Cambria Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnDelete" layoutX="380.0" layoutY="519.0" mnemonicParsing="false" onAction="#deleteOnAction" text="Delete Category">
+               <font>
+                  <Font name="Cambria Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnAdd" layoutX="136.0" layoutY="519.0" mnemonicParsing="false" onAction="#addOnAction" prefWidth="106.0" text="Add Category">
+               <font>
+                  <Font name="Cambria Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnRefresh" layoutX="517.0" layoutY="519.0" mnemonicParsing="false" onAction="#refreshOnAction" text="Refresh">
+               <font>
+                  <Font name="Cambria Bold" size="14.0" />
+               </font>
+            </Button>
+            <TableView fx:id="tblCategory" layoutY="78.0" onMouseClicked="#tableClickOnAction" prefHeight="426.0" prefWidth="755.0">
+              <columns>
+                <TableColumn fx:id="id" prefWidth="75.0" text="ID" />
+                <TableColumn fx:id="name" prefWidth="107.99996185302734" text="Name" />
+                  <TableColumn fx:id="description" prefWidth="136.79998779296875" text="Description" />
+                  <TableColumn fx:id="basePriceFactor" minWidth="5.60003662109375" prefWidth="112.7999267578125" text="Base Price Factor" />
+                  <TableColumn fx:id="weekendMultiplier" minWidth="0.0" prefWidth="132.80007934570312" text="Weekend Multiplier" />
+                  <TableColumn fx:id="lateFeePerDay" prefWidth="108.00006103515625" text="Late Fee Per Day" />
+                  <TableColumn fx:id="status" prefWidth="81.60000000000002" text="Status" />
+              </columns>
+            </TableView>
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>
